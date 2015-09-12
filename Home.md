@@ -14,4 +14,4 @@ is made from :
 You can find the schematic and the code and an step by step guide in order to build your own beescale.
 
 ## For the next versions 
-of beescale we recomend to use a cheaper microprocessor that draws less current when in sleeping mode
+of beescale we recomend to use a cheaper version of the arduino microprocessor (arduino pro mini) that draws less current when in sleeping mode
