@@ -1,5 +1,3 @@
-![](https://drive.google.com/open?id=0B5W3Q0OCSUekR0lCS1U0d0ZEbWM)
-
 Welcome to the beescale wiki!
 
 Beescale is a tool for beekepers. Using a scale, a gsm connection and a microcontroller, beekeepers are getting informed about the honey production of their beehives.
@@ -17,3 +15,7 @@ You can find the schematic and the code and an step by step guide in order to bu
 
 ## For the next versions 
 of beescale we recomend to use a cheaper version of the arduino microprocessor (arduino pro mini) that draws less current when in sleeping mode
+
+## Breadboard connection
+
+![gsm_ds1820_hx711_bb](https://cloud.githubusercontent.com/assets/13572514/9836405/1dfb95c6-5a21-11e5-8f64-32c7c599aa88.png)
