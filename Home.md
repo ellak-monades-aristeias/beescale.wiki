@@ -1,3 +1,5 @@
+![](https://drive.google.com/open?id=0B5W3Q0OCSUekR0lCS1U0d0ZEbWM)
+
 Welcome to the beescale wiki!
 
 Beescale is a tool for beekepers. Using a scale, a gsm connection and a microcontroller, beekeepers are getting informed about the honey production of their beehives.
