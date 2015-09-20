@@ -22,4 +22,4 @@ of beescale we recomend to use a cheaper version of the arduino microprocessor (
 
 ## Schematic
 
-![gsm_ds1820_hx711_schem](https://cloud.githubusercontent.com/assets/13572514/9836417/a1fd49f0-5a21-11e5-9a7c-8cafb54d4561.png)
+![gsm_ds1820_hx711_schem](https://cloud.githubusercontent.com/assets/13572514/9836417/a1fd49f0-5a21-11e5-9a7c-8cafb54d4561.png) 
