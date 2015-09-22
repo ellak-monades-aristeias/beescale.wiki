@@ -3,3 +3,5 @@ The DS18B20 digital thermometer provides 9-bit to 12-bit Celsius temperature mea
 ±0.5°C  over  the  range  of -10°C  to  +85°C.  In addition, the DS18B20 can derive power directly from the ata line (“parasite power”), eliminating the need for an external power supply. 
 
 ![Dallas Temperature Sensor](http://www.active-robots.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/t/e/temp-250.jpg);
+
+![](http://johnboucha.com/wp-content/uploads/2014/06/DS18B20.Wire_.Diagram.png)
