@@ -1,0 +1,5 @@
+DESCRIPTION
+The DS18B20 digital thermometer provides 9-bit to 12-bit Celsius temperature measurements and has  an  alarm  function  with  nonvolatile  user-programmable  upper  and  lower  trigger  points.The DS18B20 communicates over a 1-Wire bus that by definition requires only one data line (and ground)  for  communication  with  a  central microprocessor.  It  has  an  operating  temperature range  of -55°C  to  +125°C  and is  accurate  to 
+±0.5°C  over  the  range  of -10°C  to  +85°C.  In addition, the DS18B20 can derive power directly from the ata line (“parasite power”), eliminating the need for an external power supply. 
+
+![Dallas Temperature Sensor](https://www.google.gr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRxqFQoTCLTS6ZDii8gCFU8Y2wodz28OAw&url=http%3A%2F%2Fha.privateeyepi.com%2Fstore%2Findex.php%3Froute%3Dproduct%2Fproduct%26product_id%3D63&bvm=bv.103388427,d.bGQ&psig=AFQjCNHZMnGbAtet2oEMfeXDti28twi6zA&ust=1443049939944471)
