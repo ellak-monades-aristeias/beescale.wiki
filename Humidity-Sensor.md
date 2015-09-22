@@ -12,7 +12,13 @@ DHT11 sensor
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_schem.png?raw=true)
 
 ### Code
+
 `
+`
+
+
+
+
 #include <dht11.h>
 
 dht11 DHT11;
@@ -71,4 +77,4 @@ void loop()
 
   delay(2000);
 }
-`
+``
