@@ -1,4 +1,4 @@
-This sensot has 4 Pin , GND, DATA, NC and VDD. It Ο αισθητηρας μπορεί να τροφοδοτηθεί με τασή μεταξυ 3.0V και 5.5 V. Το GND συνδέεται με τη γείωση και το VDD με +5V απο τον Arduino. 
+This sensor has 4 Pin , GND, DATA, NC and VDD. It can be powered between 3.0V and 5.5 V.
 
 
 DHT11 sensor
