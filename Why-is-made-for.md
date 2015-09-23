@@ -1,4 +1,8 @@
-Map the nectar flow:  Track weight gain over time to see the start and finish of the nectar flow.
-Identify when the supers are full: Set maximum weight threshold to receive an automatic email/SMS alert when the supers are full.
-Identify when winter feeding is required: Set minimum weight threshold to receive an email/SMS alert when winter store levels are low and the bees need feeding.
-Compare colony strength and productivity: See which colonies are most productive throughout the season.
+Specificaly, whenever the beekeeper wants to be informed about the weight of his hives, that means about how much honey there is inside, he sends an SMS. After that, arduino GSM shield sends him back a message with the sensors values. So he can :
+
+- know if the nectar flow is over and he should go to pick up the honey so he can save lot ot fuels
+- know if the bees needs to be feeding at winter time
+- compare colony strength and productivity by seeing which colonies are most productive throughout the season.
+- know the weather conditions of the area 
+
+In cocnlusion, depending on the message he can take the best desicion about his next actions
