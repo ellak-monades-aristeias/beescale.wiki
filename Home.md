@@ -1,8 +1,8 @@
-Welcome to the beescale wiki!
+# Welcome to the beescale wiki!
 
 Beescale is a tool for beekepers. Using a scale, a gsm connection and a microcontroller, beekeepers are getting informed about the honey production of their beehives.
 
-## The first prototype of the beescale 
+# ## The first prototype of the beescale 
 is made from :
 - an arduino uno microprocessor
 - the arduino gsm shield
