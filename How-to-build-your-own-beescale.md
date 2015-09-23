@@ -5,8 +5,6 @@
 
 ### Schematic
 ### Code
-## For the next versions 
-of beescale we recomend to use a cheaper version of the arduino microprocessor (arduino pro mini) that draws less current when in sleeping mode
 
 
 
