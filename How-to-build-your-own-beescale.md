@@ -1,6 +1,7 @@
+## Step by step guide in order to build your own beescale.
 
-You can find the schematic and the code and an step by step guide in order to build your own beescale.
-
+### Schematic
+### Code
 ## For the next versions 
 of beescale we recomend to use a cheaper version of the arduino microprocessor (arduino pro mini) that draws less current when in sleeping mode
 
