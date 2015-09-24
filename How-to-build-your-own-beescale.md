@@ -59,7 +59,7 @@ You must again have in mind that GSM uses 2,3 and 7 analog pins so you should no
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_hx711_schem.png?raw=true)
 
 ### Code
-``// Include the GSM library`
+`// Include the GSM library`
 `#include <GSM.h>`
 `//Libraries for temperature`
 `#include <OneWire.h>`
@@ -184,6 +184,5 @@ You must again have in mind that GSM uses 2,3 and 7 analog pins so you should no
  `delay (10000);`
 `}`
 
-```
 
 ## For the next versions of beescale we recomend to use a cheaper version of the arduino microprocessor (arduino pro mini) that draws less current when in sleeping mode
