@@ -185,4 +185,4 @@ You must again have in mind that GSM uses 2,3 and 7 analog pins so you should no
 `}`
 
 
-## For the next versions of beescale we recomend to use a cheaper version of the arduino microprocessor (arduino pro mini) that draws less current when in sleeping mode
+### For the next versions of beescale we recomend to use a cheaper version of the arduino microprocessor (arduino pro mini) that draws less current when in sleeping mode
