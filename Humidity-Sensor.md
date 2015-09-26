@@ -13,20 +13,6 @@ DHT11 sensor
 
 ### Code
 
-`This sensor has 4 Pin , GND, DATA, NC and VDD. It can be powered between 3.0V and 5.5 V.`
-
-
-`DHT11 sensor`
-
-`![](http://ecx.images-amazon.com/images/I/61VoA4ed2mL._SX425_.jpg)`
-
-`Συνδεσμολογία του DHT11.`
-
-`![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_bb.png?raw=true)`
-
-`![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_schem.png?raw=true)`
-
-`### Code`
 
 `// Example testing sketch for various DHT humidity/temperature sensors`
 `// Written by ladyada, public domain`
