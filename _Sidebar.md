@@ -1,6 +1,6 @@
 ### Περιεχόμενα
-* [Beescale] (Home) 
-  * [Eλληνικά](Παρουσίαση των επιμέρους στοιχείων)
+* [English] (Home) 
+* [Eλληνικά](Παρουσίαση των επιμέρους στοιχείων)
 
 * Παράρτημα
-  * [Κώδικας](https://github.com/ellak-monades-aristeias/beescale/tree/master/Code)
+  * [Κώδικας/Code](https://github.com/ellak-monades-aristeias/beescale/tree/master/Code)
