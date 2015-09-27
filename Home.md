@@ -8,3 +8,6 @@ Beescale is a tool for beekepers. Using a scale, a gsm connection and a microcon
 - an amplifier
 - a temperature sensor
 - batteries
+
+[How to build your own beescale](How to build your own beescale)
+==============
