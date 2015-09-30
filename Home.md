@@ -9,7 +9,7 @@ Beescale is a tool for beekepers. Using a scale, a gsm connection and a microcon
 - a temperature sensor
 - batteries
 
-## [How to build your own beescale](How to build your own beescale)
+## [Βuild your own beescale](Βuild your own beescale)
 ## [Humidity Sensor](Humidity Sensor)
 ## [Load cell sensor](Load cell sensor)
 ## [Temperature Sensor](Temperature Sensor)
