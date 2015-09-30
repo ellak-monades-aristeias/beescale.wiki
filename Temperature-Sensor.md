@@ -1,7 +1,7 @@
 #####  DESCRIPTION
-The DS18B20 digital thermometer that communicates over a 1-Wire bus that by definition requires only one data line (and ground)  for  communication  with  a  central microprocessor.  It  has  an  operating  temperature range  of -55°C  to  +125°C  and is  accurate  to ±0.5°C  over  the  range  of -10°C  to  +85°C.  In addition, the DS18B20 can derive power directly from the ata line (“parasite power”), eliminating the need for an external power supply. 
+The DS18B20 is a digital thermometer that communicates over a 1-Wire bus that by definition requires only one data line (and ground)  for  communication  with  a  central microprocessor.  It  has  an  operating  temperature range  of -55°C  to  +125°C  and is  accurate  to ±0.5°C  over  the  range  of -10°C  to  +85°C.  In addition, the DS18B20 can derive power directly from the data line (“parasite power”).  This makes it great for use as an external sensor.
 
-The DS18B20 can be powered by between 3.0V and 5.5V so you can simply connect its GND pin to 0V and the VDD pin to +5V from the Arduino. However, the DS18B20 can also extract its power from the data line which means we only effectively need two wires to connect it up. This makes it great for use as an external sensor. So we will use the 2 wire method. Simply connect both the GND and VDD pins to 0V (yes both). Then connect the DQ pin to pin 2 on the Arduino board (can be any Arduino digital pin)A 4K7 ohm pullup resistor is required on the DQ pin to pull it up to 5V
+The DS18B20 can be powered between 3.0V and 5.5V. Connect both the GND and VDD pins to 0V. Then connect the DQ pin to pin 2 on the Arduino board (or any digital pin of the Arduino board). Connect a 4K7 ohm pullup resistor between DQ pin and +5 V.
 
 ![Dallas Temperature Sensor](http://www.active-robots.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/t/e/temp-250.jpg);
 
