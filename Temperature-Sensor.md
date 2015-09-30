@@ -6,7 +6,7 @@ The DS18B20 can be powered between 3.0V and 5.5V. Connect both the GND and VDD p
          The DS1820 Sensor  
 ![Dallas Temperature Sensor](http://www.active-robots.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/t/e/temp-250.jpg);
 
-                                        Sensor setup on the breadboard
+                                             Sensor setup on the breadboard
 
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_bb.png?raw=true)
 
