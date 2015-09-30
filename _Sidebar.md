@@ -1,13 +1,18 @@
 ### Περιεχόμενα / Contents
 * [English] (Home)
-   * [How to build your own beescale](How to build your own beescale)
+   * [Βuild your own beescale](Βuild your own beescale)
    * [Humidity Sensor](Humidity Sensor)
    * [Load cell sensor](Load cell sensor)
    * [Temperature Sensor](Temperature Sensor)
    * [Why is made for](Why is made for)
  
 * [Eλληνικά](Εισαγωγή)
- * [Aισθητήρας Θερμοκρασίας](Αισθητήρας Θερμοκρασίας)
+   * [Κατασκεύασε το δικό σου beescale](Κατασκεύασε το δικό σου beescale)
+   * [Αισθητήρας Υγρασίας](Αισθητήρας Υγρασίας)
+   * [Aισθητήρας Θερμοκρασίας](Αισθητήρας Θερμοκρασίας)  
+   * [Αισθητήρας βάρους](Αισθητήρας βάρους)
+   * [Σκοπός χρήσης](Σκοπός χρήσης)
+  
 
 * Παράρτημα
   * [Κώδικας/Code](https://github.com/ellak-monades-aristeias/beescale/tree/master/Code)
