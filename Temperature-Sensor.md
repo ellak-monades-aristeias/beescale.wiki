@@ -3,9 +3,10 @@ The DS18B20 is a digital thermometer that communicates over a 1-Wire bus that by
 
 The DS18B20 can be powered between 3.0V and 5.5V. Connect both the GND and VDD pins to 0V. Then connect the DQ pin to pin 2 on the Arduino board (or any digital pin of the Arduino board). Connect a 4K7 ohm pullup resistor between DQ pin and +5 V.
 
+         The DS1820 Sensor  
 ![Dallas Temperature Sensor](http://www.active-robots.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/t/e/temp-250.jpg);
 
-sensor setup on a breadboard
+                                        Sensor setup on the breadboard
 
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_bb.png?raw=true)
 
