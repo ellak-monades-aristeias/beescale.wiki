@@ -2,11 +2,11 @@
 
 What we will use:
 - an arduino uno microprocessor
-- the arduino gsm shield
-- a load cell
-- an amplifier
-- a humidity sensor
-- a temperature sensor
+- the arduino gsm shield with an SMA antenna
+- one load cell
+- one HX711 amplifier
+- one DHT11 humidity sensor
+- one Dallas DS1820 temperature sensor
 - batteries
 
 First of all we just put the gsm shield on the arduino
