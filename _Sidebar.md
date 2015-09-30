@@ -7,7 +7,7 @@
    * [Why is made for](Why is made for)
  
 * [Eλληνικά](Εισαγωγή)
- * [Aισθητήρας Θερμοκρασίας DS18B20](Αισθητήρας Θερμοκρασίας DS18B20)
+ * [Aισθητήρας Θερμοκρασίας](Αισθητήρας Θερμοκρασίας)
 
 * Παράρτημα
   * [Κώδικας/Code](https://github.com/ellak-monades-aristeias/beescale/tree/master/Code)
