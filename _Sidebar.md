@@ -5,7 +5,7 @@
    * [Load cell sensor](Load cell sensor)
    * [Temperature Sensor](Temperature Sensor)
    * [Why is made for](Why is made for)
- 
+   * [Further Development](Further Development)
 * [Eλληνικά](Εισαγωγή)
    * [Κατασκεύασε το δικό σου beescale](Κατασκεύασε το δικό σου beescale)
    * [Αισθητήρας Υγρασίας](Αισθητήρας Υγρασίας)
