@@ -1,0 +1,1 @@
+For the next versions of beescale we recomend to use a cheaper version of the arduino microprocessor (as arduino pro mini) that draws less current when runs in sleeping mode
