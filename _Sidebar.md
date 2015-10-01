@@ -17,3 +17,4 @@
 
 * Παράρτημα
   * [Κώδικας/Code](https://github.com/ellak-monades-aristeias/beescale/tree/master/Code)
+  * [Χρονοδιάγραμμα](Χρονοδιάγραμμα)
