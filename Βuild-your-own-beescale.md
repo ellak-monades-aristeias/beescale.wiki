@@ -11,9 +11,11 @@ What we will use:
 
 First of all we just put the gsm shield on the arduino
 
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmeQs98pj5_RApxTm2JeWXNWPoqmSY_HelkkSCigZpILly6LHyYQ)
+
 ### Breadboard connection
 
-![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmeQs98pj5_RApxTm2JeWXNWPoqmSY_HelkkSCigZpILly6LHyYQ)
+
 
 ### Schematic
 ---
