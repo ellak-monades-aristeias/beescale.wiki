@@ -58,43 +58,46 @@ The DS18B20 can be powered between 3.0V and 5.5V. Connect both the GND and VDD p
 But we don't want our scale to weight without stop and also we don't want our battery charge off in one day.
 So we will use _atmega_'s Sleeping modes to reduse the power consumption. In that case we gona use _LowPower.h _library. The maximum time that can use sleeping mode is 8s. For example if we want to take one measurement per minute, one minute is 60 sec / 8 s = 7.5, so if you tell him to take one measurement per 8 times that awakens, then we will have a measure per 1 minute. The following code puts in sleeping mode the arduino and measure one time per minute the temperature.
 
-`#include <OneWire.h>`
-`#include <DallasTemperature.h>`
-`#include <LowPower.h> // include LowPower library`
-`// Data wire is plugged into pin 2 on the Arduino`
-`#define ONE_WIRE_BUS 2`
-`// Setup a oneWire instance to communicate with any OneWire devices `
-`// (not just Maxim/Dallas temperature ICs)`
-`OneWire oneWire(ONE_WIRE_BUS);`
+
+```Arduino
+ #include <OneWire.h> 
+ #include <DallasTemperature.h> 
+ #include <LowPower.h> // include LowPower library 
+ // Data wire is plugged into pin 2 on the Arduino 
+ #define ONE_WIRE_BUS 2 
+ // Setup a oneWire instance to communicate with any OneWire devices  
+ // (not just Maxim/Dallas temperature ICs) 
+ OneWire oneWire(ONE_WIRE_BUS); 
  
-`// Pass our oneWire reference to Dallas Temperature.`
-`DallasTemperature sensors(&oneWire);`
- `int wait=1;// μεταβλητή για να μετράει πόσες φορές ξυπνάει απο sleeping mode`
-`void setup(void)`
-`{`
-  `// start serial port`
-  `Serial.begin(9600);`
-  `Serial.println("Dallas Temperature IC Control Library Demo");`
-  `// Start up the library`
-  `sensors.begin();`
-`}`
+ // Pass our oneWire reference to Dallas Temperature. 
+ DallasTemperature sensors(&oneWire); 
+  int wait=1;// μεταβλητή για να μετράει πόσες φορές ξυπνάει απο sleeping mode 
+ void setup(void) 
+ { 
+   // start serial port 
+   Serial.begin(9600); 
+   Serial.println("Dallas Temperature IC Control Library Demo"); 
+   // Start up the library 
+   sensors.begin(); 
+ } 
  
-`void loop(void) {`
-`Serial.print("wait =");// debugging`
-`Serial.println(wait); //debugging`
-  `if(wait>=8){`
-     `// call sensors.requestTemperatures() to issue a global temperature`
-  `// request to all devices on the bus`
-  `Serial.print(" Requesting temperatures...");`
-  `sensors.requestTemperatures(); // Send the command to get temperatures`
-  `Serial.println("DONE");`
-  `Serial.print("Temperature for Device 1 is: ");`
-  `Serial.print(sensors.getTempCByIndex(0)); // Why "byIndex"? `
-    `// You can have more than one IC on the same bus. `
-    `// 0 refers to the first IC on the wire`
-    `wait=0;// αρχικοποιεί την μεταβλητή wait`
-    `}            `
-    `delay(100);`
-  `LowPower.powerDown(SLEEP_8S, ADC_OFF, BOD_OFF);      `
-  `wait++;// αυξάνει κατα 1 την μεταβλητή wait`
-`}`
+ void loop(void) { 
+ Serial.print("wait =");// debugging 
+ Serial.println(wait); //debugging 
+   if(wait>=8){ 
+      // call sensors.requestTemperatures() to issue a global temperature 
+   // request to all devices on the bus 
+   Serial.print(" Requesting temperatures..."); 
+   sensors.requestTemperatures(); // Send the command to get temperatures 
+   Serial.println("DONE"); 
+   Serial.print("Temperature for Device 1 is: "); 
+   Serial.print(sensors.getTempCByIndex(0)); // Why "byIndex"?  
+     // You can have more than one IC on the same bus.  
+     // 0 refers to the first IC on the wire 
+     wait=0;// αρχικοποιεί την μεταβλητή wait 
+     }             
+     delay(100); 
+   LowPower.powerDown(SLEEP_8S, ADC_OFF, BOD_OFF);       
+   wait++;// αυξάνει κατα 1 την μεταβλητή wait 
+ }
+```
