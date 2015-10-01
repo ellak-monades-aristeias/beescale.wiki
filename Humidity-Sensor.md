@@ -1,4 +1,4 @@
-This sensor has 4 Pin , GND, DATA, NC and VDD. It can be powered between 3.0V and 5.5 V.
+This sensor has 4 Pin , GND, DATA, NC and VDD. It can be powered between 3.5V and 5.5 V.
 
 
 DHT11 sensor
