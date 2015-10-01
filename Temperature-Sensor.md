@@ -13,47 +13,46 @@ The DS18B20 can be powered between 3.0V and 5.5V. Connect both the GND and VDD p
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_schem.png?raw=true)
 
 ### Code
+```Arduino
+ #include <OneWire.h> // κανουμε include τη βιβλιοθηκη Onewire 
+ #include <DallasTemperature.h> // κανουμε include τη βιβλιοθηκη DallasTemperature 
+ 
+ // Ο ακροδέκτης για τα δεδομένα ειναι συνδεδεμένο στο pin2 
+ #define ONE_WIRE_BUS 2 
+ 
+ // Setup a oneWire instance to communicate with any OneWire devices  
+ // (not just Maxim/Dallas temperature ICs) 
+ OneWire oneWire(ONE_WIRE_BUS); 
+ 
+ // Pass our oneWire reference to Dallas Temperature. 
+ DallasTemperature sensors(&oneWire); 
+ 
+ void setup(void) 
+ { 
+   // start serial port 
+   Serial.begin(9600); 
+   Serial.println("Dallas Temperature IC Control Library Demo"); 
 
-`#include <OneWire.h> // κανουμε include τη βιβλιοθηκη Onewire`
-`#include <DallasTemperature.h> // κανουμε include τη βιβλιοθηκη DallasTemperature`
+   // Start up the library 
+   sensors.begin(); 
+ } 
  
-`// Ο ακροδέκτης για τα δεδομένα ειναι συνδεδεμένο στο pin2`
-`#define ONE_WIRE_BUS 2`
  
-`// Setup a oneWire instance to communicate with any OneWire devices `
-`// (not just Maxim/Dallas temperature ICs)`
-`OneWire oneWire(ONE_WIRE_BUS);`
- 
-`// Pass our oneWire reference to Dallas Temperature.`
-`DallasTemperature sensors(&oneWire);`
- 
-`void setup(void)`
-`{`
-  `// start serial port`
-  `Serial.begin(9600);`
-  `Serial.println("Dallas Temperature IC Control Library Demo");`
+ void loop(void) 
+ { 
+   // call sensors.requestTemperatures() to issue a global temperature 
+   // request to all devices on the bus 
+   Serial.print(" Requesting temperatures..."); 
+   sensors.requestTemperatures(); // Send the command to get temperatures 
+   Serial.println("DONE"); 
 
-  `// Start up the library`
-  `sensors.begin();`
-`}`
- 
- 
-`void loop(void)`
-`{`
-  `// call sensors.requestTemperatures() to issue a global temperature`
-  `// request to all devices on the bus`
-  `Serial.print(" Requesting temperatures...");`
-  `sensors.requestTemperatures(); // Send the command to get temperatures`
-  `Serial.println("DONE");`
+   Serial.print("Temperature for Device 1 is: "); 
+   Serial.print(sensors.getTempCByIndex(0)); // Why "byIndex"?  
+     // You can have more than one IC on the same bus.  
+     // 0 refers to the first IC on the wire 
+ } 
+```
 
-  `Serial.print("Temperature for Device 1 is: ");`
-  `Serial.print(sensors.getTempCByIndex(0)); // Why "byIndex"? `
-    `// You can have more than one IC on the same bus. `
-    `// 0 refers to the first IC on the wire`
- 
-
-
-`}`
 
 But we don't want our scale to weight without stop and also we don't want our battery charge off in one day.
 So we will use _atmega_'s Sleeping modes to reduse the power consumption. In that case we gona use _LowPower.h _library. The maximum time that can use sleeping mode is 8s. For example if we want to take one measurement per minute, one minute is 60 sec / 8 s = 7.5, so if you tell him to take one measurement per 8 times that awakens, then we will have a measure per 1 minute. The following code puts in sleeping mode the arduino and measure one time per minute the temperature.
