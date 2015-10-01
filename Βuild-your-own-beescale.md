@@ -52,11 +52,11 @@ You must again have in mind that GSM uses 2,3 and 7 analog pins so you should no
 ### Schematic
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_schem.png?raw=true)
 
-##All together now
-![gsm_ds1820_hx711_bb](https://cloud.githubusercontent.com/assets/13572514/9836405/1dfb95c6-5a21-11e5-8f64-32c7c599aa88.png)
+##Finally
+![uno_gsm_ds18b20_dht11_hx711_load_cell_ v1_1_bb](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_hx711_load_cell_%20v1_1_bb.png)
 
 ### Schematic
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_hx711_schem.png?raw=true)
+![uno_gsm_ds18b20_dht11_hx711_load_cell_ v1_1_schem](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_hx711_load_cell_%20v1_1_schem.png)
 
 ### Code
 `// Include the GSM library`
@@ -183,5 +183,4 @@ You must again have in mind that GSM uses 2,3 and 7 analog pins so you should no
     `// 0 refers to the first IC on the wire`
  `delay (10000);`
 `}`
-
 
