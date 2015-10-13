@@ -41,10 +41,10 @@
 ### Σχεδιάγραμμα
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_schem.png?raw=true)
 
-## Κύκλωμα
+## Ολοκληρωμένο Κύκλωμα
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_DFhx711_load_cell_%20v1_1_bb.png)
 
-### Σχεδιάγραμμα
+### Ολοκληρωμένο Σχεδιάγραμμα
 ![uno_gsm_ds18b20_dht11_hx711_load_cell_ v1_1_schem](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_DFhx711_load_cell_%20v1_1_schem.png)
 
 ### Κώδικας
