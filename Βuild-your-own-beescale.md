@@ -18,7 +18,7 @@ Now we can upload some examples from arduino.ide GSM library to know it better.
 
 ##Load Cell Sensor
 
-Now its time for our load cell sensor.Because we want to increase the signal we will use HX711 amplifier. Its not dificult job to make the connection.You must take care that GSM uses 2,3 and 7 analog pins so you should not have any sensor there.
+Now its time for our load cell sensor.Because we want to increase the signal we will use HX711 amplifier. The GSM shield uses 2,3 and 7 digital pins so you should not have any sensor there.
 
 ### Breadboard connection
 ---
