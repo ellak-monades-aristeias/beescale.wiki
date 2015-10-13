@@ -9,7 +9,7 @@ What we will use:
 - one Dallas DS1820 temperature sensor
 - batteries
 
-First of all we just put the gsm shield on the arduino
+First of all, we place the gsm shield on the arduino
 
 ![](https://www.arduino.cc/en/uploads/Guide/GSM_UNO_stacked.jpg)
 
@@ -21,14 +21,12 @@ Now we can upload some examples from arduino.ide GSM library to know it better.
 Now its time for our load cell sensor.Because we want to increase the signal we will use HX711 amplifier. The GSM shield uses 2,3 and 7 digital pins so you should not have any sensor there.
 
 ### Breadboard connection
----
-### Schematic
----
+![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/Connection_Diagram_df_HX711.png)
 
-After that we place the sensors.
+Next, we place the humidity and temperature sensors.
 
 ## Dallas temperature Sensor
-Exept from the sensor you will need a 4K7 ohm pullup resistor.
+Except from the sensor you will need a 4K7 ohm pullup resistor.
 
 ### Breadboard connection
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_bb.png?raw=true)
@@ -47,59 +45,179 @@ You must again have in mind that GSM uses 2,3 and 7 analog pins so you should no
 ### Schematic
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_schem.png?raw=true)
 
-##Finally
+##Final Breadboard Connection
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_DFhx711_load_cell_%20v1_1_bb.png)
 
-### Schematic
+###Final Schematic
 ![uno_gsm_ds18b20_dht11_hx711_load_cell_ v1_1_schem](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_DFhx711_load_cell_%20v1_1_schem.png)
 
 ### Code
 ```Arduino
-// Include the GSM library
-#include <GSM.h>
-//Libraries for temperature
+
+#include "DHT.h"
+#include "HX711.h"
 #include <OneWire.h>
 #include <DallasTemperature.h>
-#include <Hx711.h>
+#include <LowPower.h>
 
-// Data wire is plugged into pin 2 on the Arduino
-#define ONE_WIRE_BUS 6
-
+// Include the GSM library
+#include <GSM.h>
+//Initialize instances of the classes you're going to use. You're going to need both the GSM and GSMSMS class.
+GSM gsmAccess;
+GSM_SMS sms;
 // PIN Number
 #define PINNUMBER ""
 
- 
-// Setup a oneWire instance to communicate with any OneWire devices
-// (not just Maxim/Dallas temperature ICs)
+// Array to hold the number to send sms
+//char numtel[20]= "6949822676";
+
+float therm;
+float maza;
+float humid;
+
+
+// ************** ONE WIRE Ds1820
+// Data wire is plugged into port 2 on the Arduino
+#define ONE_WIRE_BUS 6
+// Setup a oneWire instance to communicate with any OneWire devices (not just Maxim/Dallas temperature ICs)
 OneWire oneWire(ONE_WIRE_BUS);
- 
-// Pass our oneWire reference to Dallas Temperature.
+// Pass our oneWire reference to Dallas Temperature. 
 DallasTemperature sensors(&oneWire);
-// initialize the library instance
-
-GSM gsmAccess;
-GSMVoiceCall vcs;
-GSM_SMS sms;
-
-const int sensorPin = A6;
-// Array to hold the number for the incoming call
-char numtel[20];
-float tmp = gettemp();
-//float gettemp(); 
-Hx711 scale(A4, A5);
-
-
-
-void setup()
-{
-  // initialize serial communications and wait for port to open:
-  Serial.begin(9600);
-
-  Serial.println("kaneis klhsh pairneis mnm");
  
-  // connection state
-  boolean notConnected = true;
+void setupDS1820() {
+  // Start up the library
   sensors.begin();
+  
+}
+void readDS1820() {
+  sensors.requestTemperatures(); // Send the command to get temperatures
+  therm=sensors.getTempCByIndex(0);
+  
+}
+
+// ************** hx711
+// HX711.DOUT	- pin #A4
+// HX711.PD_SCK	- pin #A3
+
+HX711 scale(A4, A3);		// parameter "gain" is ommited; the default value 128 is used by the library
+void setuphx711() {
+  // Start up the library
+// zero factor from SparkFun_HX711_Calibration by sarahalmutlaq
+ //long zero_factor = scale.read_average(); //Get a baseline reading
+  long zero_factor = 8510214;
+  scale.set_scale(2280.f);   // this value is obtained by calibrating the scale with known weights; see the README of the library for details
+ //scale.tare();			// reset the scale to 0
+	scale.set_offset(zero_factor); //Zero out the scale using a previously known zero_factor for a permanent weight on the scale
+}
+
+void readhx711(){
+
+maza= scale.get_units(10), 1;
+  
+
+  scale.power_down();			        // put the ADC in sleep mode
+  delay(1000);
+  
+}
+
+// ************** DHT11
+
+#define DHTPIN 8     // what pin we're connected to
+
+// Uncomment whatever type you're using!
+#define DHTTYPE DHT11   // DHT 11 
+//#define DHTTYPE DHT22   // DHT 22  (AM2302)
+//#define DHTTYPE DHT21   // DHT 21 (AM2301)
+
+// Connect pin 1 (on the left) of the sensor to +5V
+// NOTE: If using a board with 3.3V logic like an Arduino Due connect pin 1
+// to 3.3V instead of 5V!
+// Connect pin 2 of the sensor to whatever your DHTPIN is
+// Connect pin 4 (on the right) of the sensor to GROUND
+// Connect a 10K resistor from pin 2 (data) to pin 1 (power) of the sensor
+
+// Initialize DHT sensor for normal 16mhz Arduino
+DHT dht(DHTPIN, DHTTYPE);
+// NOTE: For working with a faster chip, like an Arduino Due or Teensy, you
+// might need to increase the threshold for cycle counts considered a 1 or 0.
+// You can do this by passing a 3rd parameter for this threshold.  It's a bit
+// of fiddling to find the right value, but in general the faster the CPU the
+// higher the value.  The default for a 16mhz AVR is a value of 6.  For an
+// Arduino Due that runs at 84mhz a value of 30 works.
+// Example to initialize DHT sensor for Arduino Due:
+//DHT dht(DHTPIN, DHTTYPE, 30);
+
+
+
+
+
+
+void setupdht11() {
+  dht.begin();
+}
+
+void readdht11() {
+	Serial.println("*********** DHT11 *********");
+  // Reading temperature or humidity takes about 250 milliseconds!
+  // Sensor readings may also be up to 2 seconds 'old' (its a very slow sensor)
+  float h = dht.readHumidity();
+ 
+  
+  // Check if any reads failed and exit early (to try again).
+  if (isnan(h)) {
+    Serial.println("Failed to read from DHT sensor!");
+    return;
+  }
+
+humid=h;
+ 
+}
+
+
+
+
+//Main Code
+
+int wait=1;
+void setup(void) {
+  // start serial port
+  Serial.begin(9600);
+ 
+  //init DS1820
+  setupDS1820();
+  setuphx711();
+  setupdht11();
+}
+ 
+void loop(void) { 
+
+  
+Serial.print("wait =");
+Serial.println(wait);
+  if(wait>=3){
+  	
+
+  readDS1820();
+  
+ 
+  scale.power_up();
+  delay(500);
+  readhx711();
+  
+  Serial.print("maza in main is ");
+  Serial.println(maza);
+  
+  delay(500);
+  readdht11();
+  
+  Serial.print("humid in main is ");
+  Serial.println(humid);
+  
+  
+  
+  // ************** GSM
+// connection state
+  boolean notConnected = true;
 
   // Start GSM shield
   // If your SIM has PIN, pass it as a parameter of begin() in quotes
@@ -110,73 +228,42 @@ void setup()
     else
     {
       Serial.println("Not connected");
-     
       delay(1000);
     }
   }
-
-  // This makes sure the modem correctly reports incoming events
-  vcs.hangCall();
-  Serial.println("GSM ok");
-  Serial.println("pare thl");
-}
-
-void loop()
-{
-  // Check the status of the voice call
-  switch (vcs.getvoiceCallStatus())
-  {
-    case IDLE_CALL: // Nothing is happening
-
-      break;
-
-    case RECEIVINGCALL: // Yes! Someone is calling us
-
-      Serial.println("driiin driiin");
-
-      // Retrieve the calling number
-      vcs.retrieveCallingNumber(numtel, 20);
-
-      // Print the calling number
-      Serial.print("arithmos:");
-      Serial.println(numtel);
-
-      // Answer the call, establish the call
-      vcs.answerCall();
-
-//----------------
-       // sms text
-  Serial.print("h thermokrasia einai: ");
-  Serial.print(tmp);
-  Serial.print("to varos einai: ");
-  Serial.println(scale.getGram());
+  Serial.println("GSM initialized");
+  	
   
+  delay(500);
+  
+  //----------------
+  
+  // sms text
+
+ 
   // send the message
   sms.beginSMS(numtel);
-  sms.print("h therm einai: ");
-  sms.print(tmp);
-  sms.print("ta kg einai: "); 
-  sms.println(scale.getGram());
+  sms.print("zigizei");
+  sms.print(maza);
+  sms.print("grammaria ");
+  sms.print(" ,hum=");
+  sms.print(humid);
+  sms.print("%");
+  sms.print(" ,temp=");
+  sms.print(therm);
   sms.endSMS();
   Serial.println("\nto minima stalthike!\n");
-//---------------
-  vcs.hangCall();
-      break;
-  }
-  delay(1000);
-}
+  
+//------------
 
-float gettemp()
-{
-  // call sensors.requestTemperatures() to issue a global temperature
-  // request to all devices on the bus
-  //Serial.print(" Requesting temperatures...");
-  sensors.requestTemperatures(); // Send the command to get temperatures
-  //Serial.print("Temperature for Device 1 is: ");
-  //Serial.print(sensors.getTempCByIndex(0)); // Why "byIndex"?
-   return float (sensors.getTempCByIndex(0));
-    // You can have more than one IC on the same bus.
-    // 0 refers to the first IC on the wire
- delay (10000);
+  wait=1;
+    }	  	  
+    delay(1000);//delay
+  LowPower.powerDown(SLEEP_8S, ADC_OFF, BOD_OFF);	  
+  wait++;
+  delay(500);
+
+}
+delay(10000);
 }
 ```
