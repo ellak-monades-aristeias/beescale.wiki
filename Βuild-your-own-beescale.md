@@ -11,7 +11,7 @@ What we will use:
 
 First of all we just put the gsm shield on the arduino
 
-![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmeQs98pj5_RApxTm2JeWXNWPoqmSY_HelkkSCigZpILly6LHyYQ)
+![](https://www.arduino.cc/en/uploads/Guide/GSM_UNO_stacked.jpg)
 
 ### Breadboard connection
 
