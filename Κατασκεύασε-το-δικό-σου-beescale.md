@@ -12,3 +12,44 @@
 Αρχικά τοποθετήστε το gsm shield στον Arduino
 
 ![](https://www.arduino.cc/en/uploads/Guide/GSM_UNO_stacked.jpg)
+
+
+### Κώδικας
+Τώρα μπορείτε να ανεβάσετε παραδείγματα απο το περιβάλλον του Arduino IDE της βιβλιοθήκης GSM για να επιβεβαιώσετε ότι λειτουργεί.
+
+##Αισθητήρας Βάρους
+
+Για να συνδέσουμε τον αισθητήρα βάρους, θα χρησιμοποιήσουμε τον ενισχυτή σήματος HX711. Λάβετε υπ'όψιν σας ότι το GSM shield δεσμεύει τα digital pin 2,3 και 7.
+
+### Συνδέσεις
+---
+### Σχεδιάγραμμα
+---
+
+After that we place the sensors.
+
+## Αισθητήρας Θερμοκρασίας
+Εκτός του αισθητήρα θα χρειαστεί και μια αντίσταση 4,7 ΚΩ.
+
+### Συνδέσεις
+![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_bb.png?raw=true)
+
+### Σχεδιάγραμμα
+
+![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_schem.png?raw=true)
+
+##Αισθητήρας Υγρασίας
+
+### Συνδέσεις
+![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_bb.png?raw=true)
+
+### Σχεδιάγραμμα
+![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_schem.png?raw=true)
+
+## Συνδέσεις
+![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_DFhx711_load_cell_%20v1_1_bb.png)
+
+### Σχεδιάγραμμα
+![uno_gsm_ds18b20_dht11_hx711_load_cell_ v1_1_schem](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_DFhx711_load_cell_%20v1_1_schem.png)
+
+### Κώδικας
