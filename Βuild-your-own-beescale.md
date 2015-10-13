@@ -15,7 +15,6 @@ First of all we just put the gsm shield on the arduino
 
 ### Code
 Now we can upload some examples from arduino.ide GSM library to know it better.
-Also you can find at our wiki examples at the GSM page.
 
 ##Load Cell Sensor
 
