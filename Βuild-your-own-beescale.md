@@ -13,12 +13,6 @@ First of all we just put the gsm shield on the arduino
 
 ![](https://www.arduino.cc/en/uploads/Guide/GSM_UNO_stacked.jpg)
 
-### Breadboard connection
-
-
-
-### Schematic
----
 ### Code
 Now we can upload some examples from arduino.ide GSM library to know it better.
 Also you can find at our wiki examples at the GSM page.
