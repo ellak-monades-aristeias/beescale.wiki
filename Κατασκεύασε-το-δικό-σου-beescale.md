@@ -23,10 +23,7 @@
 
 ### Συνδέσεις
 ---
-### Σχεδιάγραμμα
----
-
-After that we place the sensors.
+![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/Connection_Diagram_df_HX711.png)
 
 ## Αισθητήρας Θερμοκρασίας
 Εκτός του αισθητήρα θα χρειαστεί και μια αντίσταση 4,7 ΚΩ.
