@@ -11,7 +11,7 @@
 
 Αρχικά τοποθετήστε το gsm shield στον Arduino
 
-![](https://www.arduino.cc/en/uploads/Guide/GSM_UNO_stacked.jpg)
+<img src="https://www.arduino.cc/en/uploads/Guide/GSM_UNO_stacked.jpg" width="500">
 
 Τώρα μπορείτε να ανεβάσετε παραδείγματα από το περιβάλλον του Arduino IDE της βιβλιοθήκης GSM για να επιβεβαιώσετε ότι λειτουργεί.
 
