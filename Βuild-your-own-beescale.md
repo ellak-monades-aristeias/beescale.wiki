@@ -11,7 +11,7 @@ What we will use:
 
 First of all, we place the gsm shield on the arduino
 
-![](https://www.arduino.cc/en/uploads/Guide/GSM_UNO_stacked.jpg)
+<img src="https://www.arduino.cc/en/uploads/Guide/GSM_UNO_stacked.jpg" width="500">
 
 ### Code
 Now we can upload some examples from arduino.ide GSM library to know it better.
@@ -21,11 +21,12 @@ Now we can upload some examples from arduino.ide GSM library to know it better.
 Now its time for our load cell sensor.Because we want to increase the signal we will use HX711 amplifier. The GSM shield uses 2,3 and 7 digital pins so you should not have any sensor there.
 
 ### Breadboard connection
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/Df_HX711/uno_DFhx711_load_cell_%20v1_1_bb.png)
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/Df_HX711/uno_DFhx711_load_cell_%20v1_1_bb.png" width="400">
+
 
 ### Schematic
 
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/Df_HX711/uno_DFhx711_load_cell_%20v1_1_schem.png)
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/Df_HX711/uno_DFhx711_load_cell_%20v1_1_schem.png" width="400">
 
 Next, we place the humidity and temperature sensors.
 
