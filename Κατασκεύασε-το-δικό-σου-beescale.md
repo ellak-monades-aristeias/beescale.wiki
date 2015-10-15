@@ -20,18 +20,23 @@
 Για να συνδέσουμε τον αισθητήρα βάρους, θα χρησιμοποιήσουμε τον ενισχυτή σήματος HX711. Λάβετε υπ'όψιν σας ότι το GSM shield δεσμεύει τα digital pin 2,3 και 7.
 
 ### Κύκλωμα
----
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/Connection_Diagram_df_HX711.png)
+
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/Df_HX711/uno_DFhx711_load_cell_%20v1_1_bb.png" width="400">
+
+### Σχεδιάγραμμα
+
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/Df_HX711/uno_DFhx711_load_cell_%20v1_1_schem.png" width="400">
 
 ## Αισθητήρας Θερμοκρασίας
 Εκτός του αισθητήρα θα χρειαστεί και μια αντίσταση 4,7 ΚΩ.
 
 ### Κύκλωμα
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_bb.png?raw=true)
+
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_bb.png" width="500">
 
 ### Σχεδιάγραμμα
 
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_schem.png?raw=true)
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_schem.png" width="500">
 
 ##Αισθητήρας Υγρασίας
 
