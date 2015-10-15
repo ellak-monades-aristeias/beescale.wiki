@@ -45,10 +45,12 @@ You must again have in mind that GSM uses 2,3 and 7 analog pins so you should no
 ##Humidity Sensor
 
 ### Breadboard connection
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_bb.png?raw=true)
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_bb.png" width="500">
+
 
 ### Schematic
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_schem.png?raw=true)
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DHT11/uno_dht11_schem.png" width="500">
+
 
 ##Final Breadboard Connection
 ![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Hardware/uno_gsm_ds18b20_dht11_DFhx711_load_cell_%20v1_1_bb.png)
