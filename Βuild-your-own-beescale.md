@@ -7,7 +7,7 @@ What we will use:
 - one HX711 amplifier
 - one DHT11 humidity sensor
 - one Dallas DS1820 temperature sensor
-- batteries
+- 4 * Alkaline batteries connected in series to supply 6V (1.5 volt each battery).
 
 First of all, we place the gsm shield on the arduino
 
