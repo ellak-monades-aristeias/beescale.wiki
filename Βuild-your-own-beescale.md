@@ -34,11 +34,11 @@ Next, we place the humidity and temperature sensors.
 Except from the sensor you will need a 4K7 ohm pullup resistor.
 
 ### Breadboard connection
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_bb.png?raw=true)
 
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_bb.png" width="500">
 ### Schematic
 
-![](https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_schem.png?raw=true)
+<img src="https://github.com/ellak-monades-aristeias/beescale/blob/master/Examples/DS18B20/uno_ds18b20_schem.png" width="500">
 
 You must again have in mind that GSM uses 2,3 and 7 analog pins so you should not have any sensor there.
 
